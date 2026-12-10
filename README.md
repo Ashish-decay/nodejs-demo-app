@@ -76,11 +76,6 @@ Then open http://localhost:3000.
 
 https://hub.docker.com/r/dec4y/nodejs-demo-app
 
-## Screenshots
-
-![Successful workflow run](screenshots/actions-run.png)
-![DockerHub tags](screenshots/dockerhub-tags.png)
-
 ## Issue Faced and Fix
 
 The first run failed at the Docker build step with `failed to read dockerfile: open Dockerfile: no such file or directory`. The file had been saved as `Dockerfile.txt`. Renaming it to `Dockerfile` with `git mv` fixed it, and the pipeline then passed.
